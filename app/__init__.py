@@ -1,0 +1,2 @@
+"""Memory Wiki application package."""
+
